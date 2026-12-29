@@ -22,7 +22,8 @@
         "colour"
       ],
       "sha256": "0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310",
-      "size": 262144
+      "size": 262144,
+      "coverSHA256": "1949011c847488be125ab6551c2f075236de0543d398368692e69d9690cd7b53"
     },
     {
       "id": "tobu-tobu-girl",
@@ -43,7 +44,8 @@
         "arcade"
       ],
       "sha256": "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f",
-      "size": 262144
+      "size": 262144,
+      "coverSHA256": "0d6a42a96588891f38f95224d50a9b5ba88bfd9755244175845c6397a55d3443"
     },
     {
       "id": "libbet",
@@ -63,7 +65,8 @@
         "puzzle"
       ],
       "sha256": "3607412031c8287cf878299ce96e581e85b852dde703806343b95576fa3ff1a9",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "2bcd04533736add18c1dd1c04499056fa1d8861f79eb4d1a7d7ddedb17b6a1fb"
     },
     {
       "id": "adjustris",
@@ -84,7 +87,8 @@
         "editor"
       ],
       "sha256": "b6c8affe6d906419cfc99ff459718f33a1868af03254a2f65cea2a9430394712",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "c8ae56a2251b3f68c1dd991685f0552e6c44d23df53299bc813a00e29fde2a07"
     },
     {
       "id": "rhythm-land",
@@ -105,7 +109,8 @@
         "minigames"
       ],
       "sha256": "820b4e543bc1afb80b66be81aca64f429e97c8c0f4b5377350353788381ab160",
-      "size": 131072
+      "size": 131072,
+      "coverSHA256": "5ce6f4868c9d6398359242e3524c98005fed5981dfc6a4460d030af97b1867eb"
     },
     {
       "id": "carazu",
@@ -125,7 +130,8 @@
         "platformer"
       ],
       "sha256": "eef9dea9ecba15be7b21f3495e8c8bad937a0b2245cac09eec8baf61dfc91fb5",
-      "size": 262144
+      "size": 262144,
+      "coverSHA256": "f111915ab52cc39ed266fcd3e3c68c5b108664db351ddcab9b890dd4183edbad"
     },
     {
       "id": "sushi-nights",
@@ -146,7 +152,8 @@
         "grappling hook"
       ],
       "sha256": "5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25",
-      "size": 131072
+      "size": 131072,
+      "coverSHA256": "24243700137e620e399b9d48f29546c6463c5bddfa6b7795c0d329936a3e471e"
     },
     {
       "id": "2048-gb",
@@ -166,7 +173,8 @@
         "puzzle"
       ],
       "sha256": "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "0d48e3fd28e55d3bdf570a3c6a515ea01b43d242082c93c68cb179dc6bed54fd"
     },
     {
       "id": "big2small",
@@ -188,7 +196,8 @@
       "cover": "covers/big2small.png",
       "licenceFile": "LICENSES/big2small.txt",
       "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
-      "size": 65536
+      "size": 65536,
+      "coverSHA256": "19397b0fe407a3217e5a90a9a804f85b4445c3a76c579688e2ff341824a48c96"
     },
     {
       "id": "dawn-will-come",
@@ -210,7 +219,8 @@
       "cover": "covers/dawn-will-come.png",
       "licenceFile": "LICENSES/dawn-will-come.txt",
       "sha256": "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f",
-      "size": 2097152
+      "size": 2097152,
+      "coverSHA256": "a16db43f6b23c0d1dca444cb7d41c5ac7d8c21da9377e1f4720a5bda18b8a4be"
     },
     {
       "id": "ucity",
@@ -232,7 +242,8 @@
         "colour"
       ],
       "sha256": "9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0",
-      "size": 131072
+      "size": 131072,
+      "coverSHA256": "e3c46c212cb4a207119598bd363d2997f0e30f3d233536123a65a4a4f45c3d58"
     },
     {
       "id": "geometrix",
@@ -254,7 +265,8 @@
         "colour"
       ],
       "sha256": "56efdf82118e5faf22511c18dd1fc2ab8bc0c5e44cd634b8e06050ff08124586",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "750f452cfd23f9dd591e1deec56bed3db0de8e0d4beecf3f2f9e67391db70565"
     },
     {
       "id": "flooder",
@@ -275,7 +287,8 @@
         "colour"
       ],
       "sha256": "2b93dd9e623678e1c5c33b942a9a5621529d9073be854b32c9f59af8b70b5292",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "a27c2c5ed2ee1da49ae5e4a6aa7b681a64c6bc8919960b7d31e65d9a57bc2e62"
     },
     {
       "id": "waternet",
@@ -297,7 +310,8 @@
       "cover": "covers/waternet.png",
       "licenceFile": "LICENSES/waternet.txt",
       "sha256": "76bfa37e0db237d5d50a3084fca9a876592aaabfd6a9533adadd2d356998423d",
-      "size": 32768
+      "size": 32768,
+      "coverSHA256": "d093909d505110833e81bdb178bf7c561a15515a0539b82d1f209996911c6840"
     },
     {
       "id": "pong-brew",
@@ -318,7 +332,8 @@
         "two paddles"
       ],
       "sha256": "3c850319ddef6d237756dd64b85ddf3b75bf7c096feb2408ed1b2dd0a05a0158",
-      "size": 8884
+      "size": 8884,
+      "coverSHA256": "f235edc9acd9859e511a833d80ba7681a503bdd866ae958e670ecd3357e34b94"
     },
     {
       "id": "feline",
@@ -339,7 +354,8 @@
         "adventure"
       ],
       "sha256": "74dbb3cbf4ac7e8b9fcae4ec653855d19c1a0a266817f9393d9bf70657694531",
-      "size": 885668
+      "size": 885668,
+      "coverSHA256": "524ba7cdf0ed99df75a523adb152fa8f98b57d19fd3b5cdede7365b5b9c28ba6"
     },
     {
       "id": "inheritors-of-the-oubliette",
@@ -361,7 +377,8 @@
         "first person"
       ],
       "sha256": "1d8b4617be75a8b7b6c5c2975ef0213ed37da669c460d967d4259b6a25d22b2e",
-      "size": 10592124
+      "size": 10592124,
+      "coverSHA256": "61a7a14adfc6a60eb53b60ca08191c2733158d5fdd9090599e954c6d629aa8fe"
     },
     {
       "id": "collie-defense",
@@ -382,7 +399,8 @@
       "cover": "covers/collie-defense.png",
       "licenceFile": "LICENSES/collie-defense.txt",
       "sha256": "ef3eb807ff0c083f64668157dd3f616ac4ec6396a79c3479af7702ddc43c6be4",
-      "size": 1207868
+      "size": 1207868,
+      "coverSHA256": "423ef21b61599b054ce96d4849bb5f548cfdb29a866b8e596c6d633e13ffcc86"
     },
     {
       "id": "solar-guard",
@@ -403,7 +421,8 @@
       "cover": "covers/solar-guard.png",
       "licenceFile": "LICENSES/solar-guard.txt",
       "sha256": "cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0",
-      "size": 4272776
+      "size": 4272776,
+      "coverSHA256": "ccbb09f1a480ee46664c060e094c7eb1d983726566804a8aa47e79914e11f047"
     },
     {
       "id": "the-purple-night",
@@ -424,7 +443,8 @@
       "cover": "covers/the-purple-night.png",
       "licenceFile": "LICENSES/the-purple-night.txt",
       "sha256": "d2e38e75d7948d2fbf38b5c4905ce1631da07cadf88082a2a8a9b4d01017e35a",
-      "size": 6214656
+      "size": 6214656,
+      "coverSHA256": "31d1c3f391909229a0249f74d41f09584122ab393a952aaf5611b1ef5ce74fd5"
     },
     {
       "id": "the-hat-chooses-the-wizard",
@@ -444,7 +464,8 @@
       "cover": "covers/the-hat-chooses-the-wizard.png",
       "licenceFile": "LICENSES/the-hat-chooses-the-wizard.txt",
       "sha256": "c417f2a110026b3553a9f0f26090b4bbbceeeac1e0c2ebb0f9d786fe2221021b",
-      "size": 1484736
+      "size": 1484736,
+      "coverSHA256": "c5c6cdcbcf398deca6248c359e806e3b00674bc68f56fdcf9f7ec02f3f353324"
     },
     {
       "id": "hyperspace-roll",
@@ -466,7 +487,8 @@
       "cover": "covers/hyperspace-roll.png",
       "licenceFile": "LICENSES/hyperspace-roll.txt",
       "sha256": "de5a61698452d5f409970f1f5e042d0d4ace21ccc0ea7d2a770b8c311b8f3c57",
-      "size": 6948016
+      "size": 6948016,
+      "coverSHA256": "c12e3aa77d4399bc892d0d1298ea1cddeda48e376a2f409c27aa1676687a4cd1"
     },
     {
       "id": "the-dungeon-puzzlers-lament",
@@ -486,7 +508,8 @@
       "cover": "covers/the-dungeon-puzzlers-lament.png",
       "licenceFile": "LICENSES/the-dungeon-puzzlers-lament.txt",
       "sha256": "26156cfca304e74015b8bd73737bb73272b0d63230d57901ece136794c0a8361",
-      "size": 695148
+      "size": 695148,
+      "coverSHA256": "682252115097b267f64f10faa8183515b73ed0216f3519b423f7e76fca746304"
     },
     {
       "id": "lane",
@@ -507,7 +530,8 @@
       "cover": "covers/lane.png",
       "licenceFile": "LICENSES/lane.txt",
       "sha256": "aaeb8fb3429cc8818e01d51a8630388fd08cb55cb9bb8034210570302901f2b7",
-      "size": 131072
+      "size": 131072,
+      "coverSHA256": "460c60a976d34dd5c289744bcd1ded202356aa00cd6449cca4d6d41f14bd750c"
     },
     {
       "id": "blob-goes-3d",
@@ -528,7 +552,8 @@
       "cover": "covers/blob-goes-3d.png",
       "licenceFile": "LICENSES/blob-goes-3d.txt",
       "sha256": "313cbb23444ef35497b4de23a459311f732c885d392f5e465ebe1861a26746f4",
-      "size": 378752
+      "size": 378752,
+      "coverSHA256": "5483adf9762773fb308bde3a240142e7dbf0b3645dac2bb38dfde02827d6b3c6"
     },
     {
       "id": "nonogram-advance",
@@ -550,7 +575,8 @@
       "cover": "covers/nonogram-advance.png",
       "licenceFile": "LICENSES/nonogram-advance.txt",
       "sha256": "e9947cf38f5b537f694ee3bd76dcc21dd6f4ed1b96bf33ae36940b9d20e1164b",
-      "size": 2531852
+      "size": 2531852,
+      "coverSHA256": "880fcd544086c90cab1a498cd6828244d849827f96269a77c701c748de84fee5"
     },
     {
       "id": "2048-advance",
@@ -570,7 +596,8 @@
       "cover": "covers/2048-advance.png",
       "licenceFile": "LICENSES/2048-advance.txt",
       "sha256": "706e37783f00a0eb48f3f2f42f9455d0766e34bc61064277127ffd2f6deb6dcf",
-      "size": 247232
+      "size": 247232,
+      "coverSHA256": "6f5712681252875d027227e2070b9e81675d32554a8e09617431eebc615655c8"
     }
   ]
 }

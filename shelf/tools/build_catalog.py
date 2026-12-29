@@ -3,6 +3,7 @@
 
     python shelf/tools/build_catalog.py           # download every ROM, hash, write catalog.json
     python shelf/tools/build_catalog.py --verify  # re-download what catalog.json points at and check
+    python shelf/tools/build_catalog.py --covers  # only refresh the covers' hashes, no downloads
 
 titles.json is the hand-maintained source of truth (everything except sha256
 and size). This script downloads each entry's downloadURL into a temp folder,
@@ -110,6 +111,7 @@ def build(verify=False):
             record = dict(entry)
             record['sha256'] = digest
             record['size'] = size
+            record['coverSHA256'] = sha256(os.path.join(SHELF, entry['cover']))
             out.append(record)
             print(f"{entry['id']:28} {size:>10} {digest[:16]}  {'local' if local else 'remote'}")
 
@@ -137,5 +139,21 @@ def build(verify=False):
     return 0
 
 
+def refresh_covers():
+    """New covers, same games: the app fetches a cover again when its hash changes."""
+    path = os.path.join(SHELF, 'catalog.json')
+    with open(path, encoding='utf-8') as f:
+        catalog = json.load(f)
+    for record in catalog['titles']:
+        record['coverSHA256'] = sha256(os.path.join(SHELF, record['cover']))
+    with open(path, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(catalog, f, indent=2, ensure_ascii=False)
+        f.write('\n')
+    print(f"cover hashes written for {len(catalog['titles'])} titles")
+    return 0
+
+
 if __name__ == '__main__':
+    if '--covers' in sys.argv:
+        sys.exit(refresh_covers())
     sys.exit(build(verify='--verify' in sys.argv))

@@ -4,7 +4,12 @@
     python shelf/tools/make_covers.py            # every title in shelf/titles.json
     python shelf/tools/make_covers.py some-id    # just one
 
-Each cover is a 600x600 PNG: the Tin olive background with diagonal stripes
+A title with a picture in shelf/art/<id>.png (a screen of the game itself, at
+its own size) gets a 720x720 cover made from it: the picture, enlarged by whole
+pixels, over a dark blur of itself, with the author, the year and the system
+pill above. The art is the game's own, under the game's licence (SOURCES.md).
+
+A title without one gets the 600x600 label: the Tin olive background with diagonal stripes
 tinted by the title's hue (the same FNV-1a hue the app derives from the id, so
 the placeholder and the cover agree), a label panel with the title, author
 and year, and the system pill in the Tin LED green. Needs Pillow.
@@ -156,6 +161,53 @@ def render(entry, dest):
     img.save(dest, optimize=True)
 
 
+ART_SIZE = 720
+ART_TOP = 96
+
+
+def render_art(entry, art_path, dest):
+    from PIL import ImageEnhance, ImageFilter
+    art = Image.open(art_path).convert('RGB')
+    w, h = art.size
+
+    # Backdrop: the middle of the picture, blown up, blurred and darkened.
+    side = min(w, h)
+    back = art.crop(((w - side) // 2, (h - side) // 2, (w + side) // 2, (h + side) // 2))
+    back = back.resize((ART_SIZE, ART_SIZE), Image.BICUBIC).filter(ImageFilter.GaussianBlur(46))
+    img = ImageEnhance.Brightness(back).enhance(0.38)
+
+    # The picture itself, whole pixels only so it stays sharp.
+    scale = max(1, min(ART_SIZE // w, (ART_SIZE - ART_TOP) // h))
+    big = art.resize((w * scale, h * scale), Image.NEAREST)
+    x = (ART_SIZE - big.width) // 2
+    y = ART_TOP + (ART_SIZE - ART_TOP - big.height) // 2
+    if big.width < ART_SIZE:
+        y = min(y, ART_SIZE - big.height - x)
+    img.paste(big, (x, y))
+    draw = ImageDraw.Draw(img, 'RGBA')
+
+    system = entry['system'].upper()
+    pf = font(32)
+    pw = draw.textlength(system, font=pf)
+    px = ART_SIZE - 32 - pw - 36
+    draw.rounded_rectangle((px, 24, ART_SIZE - 32, 76), radius=26, fill=ACCENT)
+    draw.text((px + 18, 50), system, font=pf, fill=(0x0C, 0x1A, 0x0B), anchor='lm')
+
+    # Who made it. Several licences ask for the name next to the art.
+    credit = f"{entry['author']} · {entry['year']}"
+    for size in (30, 27):
+        cf = font(size)
+        if draw.textlength(credit, font=cf) <= px - 60:
+            break
+    lines = wrap(draw, credit, cf, px - 60)[:2]
+    cy = 50 - (len(lines) - 1) * size * 0.58
+    for line in lines:
+        draw.text((36, cy), line, font=cf, fill=(255, 255, 255, 225), anchor='lm')
+        cy += size * 1.16
+
+    img.save(dest, optimize=True)
+
+
 def main():
     with open(os.path.join(SHELF, 'titles.json'), encoding='utf-8') as f:
         titles = json.load(f)['titles']
@@ -166,7 +218,11 @@ def main():
         if only and entry['id'] not in only:
             continue
         dest = os.path.join(out, entry['id'] + '.png')
-        render(entry, dest)
+        art = os.path.join(SHELF, 'art', entry['id'] + '.png')
+        if os.path.exists(art):
+            render_art(entry, art, dest)
+        else:
+            render(entry, dest)
         print('wrote', os.path.relpath(dest, SHELF))
 
 
