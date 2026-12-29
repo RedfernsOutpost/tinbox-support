@@ -7,7 +7,7 @@
 A title with a picture in shelf/art/<id>.png (a screen of the game itself, at
 its own size) gets a 720x720 cover made from it: the picture, enlarged by whole
 pixels, over a dark blur of itself, with the author, the year and the system
-pill above. The art is the game's own, under the game's licence (SOURCES.md).
+stamp above. The art is the game's own, under the game's licence (SOURCES.md).
 
 A title without one gets the 600x600 label: the Tin olive background with diagonal stripes
 tinted by the title's hue (the same FNV-1a hue the app derives from the id, so
@@ -187,11 +187,12 @@ def render_art(entry, art_path, dest):
     draw = ImageDraw.Draw(img, 'RGBA')
 
     system = entry['system'].upper()
-    pf = font(32)
+    # Stamped, not lit: the picture is the only thing on the cover with colour.
+    pf = mono(32)
     pw = draw.textlength(system, font=pf)
-    px = ART_SIZE - 32 - pw - 36
-    draw.rounded_rectangle((px, 24, ART_SIZE - 32, 76), radius=26, fill=ACCENT)
-    draw.text((px + 18, 50), system, font=pf, fill=(0x0C, 0x1A, 0x0B), anchor='lm')
+    px = ART_SIZE - 36 - pw - 32
+    draw.rounded_rectangle((px, 26, ART_SIZE - 36, 74), radius=8, fill=(0, 0, 0, 120), outline=(235, 235, 225, 130), width=3)
+    draw.text((px + 16, 51), system, font=pf, fill=(235, 235, 225, 235), anchor='lm')
 
     # Who made it. Several licences ask for the name next to the art.
     credit = f"{entry['author']} · {entry['year']}"

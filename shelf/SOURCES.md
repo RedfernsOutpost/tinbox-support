@@ -40,6 +40,10 @@ mirrored under `roms/` with its licence text beside it in `LICENSES/`.
 | nonogram-advance | Nonogram Advance | GBA | MIT | author release [nonogram_advance_v0.9.5_sram.gba](https://github.com/emmabritton/gba_nonogram_advance/releases/download/v0.9.5/nonogram_advance_v0.9.5_sram.gba) | [LICENSE](https://raw.githubusercontent.com/emmabritton/gba_nonogram_advance/main/LICENSE) |
 | 2048-advance | 2048 Advance | GBA | CC0 1.0 (whole repository) | mirror `roms/2048-advance.gba` (gbdev database copy of the jam build; no GitHub release) | [LICENSE](https://raw.githubusercontent.com/Paperdomo101/2048-GBA/main/LICENSE), [gbdev database manifest](https://raw.githubusercontent.com/gbadev-org/games/master/entries/basil-termini_2048-advance/game.json) |
 
+Cover note: the pictures in `art/`, and the covers made from them, are screens
+of the listed games. They stay under each game's own licence, and every cover
+names the author. The covers of the CC BY-SA titles are shared alike.
+
 Mirror note: the gbdev community databases (`gbdev/database` for GB, `gbadev-org/games` for GBA) keep a copy of each entry's ROM; where that copy is the only stable file it was downloaded from there, header-checked, and committed here with its hash. Where an author release exists the catalogue points at the author.
 
 Notes on names: Pong is an Atari trademark; the title is the author's own
